@@ -152,7 +152,7 @@ pillow==13.0.0
     # via matplotlib
 platformdirs==4.14.8
     # via jupyter-core
-plotly==7.1.0
+plotly==7.2.0
     # via broadbean (pyproject.toml)
 pluggy==1.7.0
     # via
