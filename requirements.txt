@@ -263,7 +263,7 @@ typing-extensions==4.16.0
     #   beautifulsoup4
     #   mypy
     #   referencing
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
 versioningit==3.3.0
     # via broadbean (pyproject.toml)
